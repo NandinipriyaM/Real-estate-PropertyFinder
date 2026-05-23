@@ -1,0 +1,42 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3006:3006"
+    environment:
+      - VITE_MAP_STYLE=https://demotiles.maplibre.org/style.json
+      - MAPBOX_ACCESS_TOKEN=pk.test.mock-token-for-testing-purposes
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3006/ > /dev/null || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+      start_period: 20s
+    networks:
+      - app-network
+
+  puppeteer-integration-tests:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      - APP_URL=http://app:3006
+      - PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
+      - PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
+      - NODE_ENV=test
+    volumes:
+      - ./test-results:/app/test-results
+    networks:
+      - app-network
+    stdin_open: true
+    tty: true
+    command: tail -f /dev/null
+
+networks:
+  app-network:
+    driver: bridge
