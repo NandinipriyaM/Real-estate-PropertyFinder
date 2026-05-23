@@ -1,0 +1,226 @@
+[
+  {
+    "id": "school_1",
+    "name": "Alamo Elementary School",
+    "type": "school",
+    "latitude": 37.7740,
+    "longitude": -122.4280,
+    "address": "250 23rd Street, San Francisco, CA"
+  },
+  {
+    "id": "school_2",
+    "name": "SF University High School",
+    "type": "school",
+    "latitude": 37.7919,
+    "longitude": -122.4536,
+    "address": "3065 Jackson Street, San Francisco, CA"
+  },
+  {
+    "id": "school_3",
+    "name": "Lick-Wilmerding High School",
+    "type": "school",
+    "latitude": 37.7374,
+    "longitude": -122.4422,
+    "address": "755 Ocean Avenue, San Francisco, CA"
+  },
+  {
+    "id": "school_4",
+    "name": "Beverly Hills High School",
+    "type": "school",
+    "latitude": 34.0673,
+    "longitude": -118.4017,
+    "address": "241 Moreno Drive, Beverly Hills, CA"
+  },
+  {
+    "id": "school_5",
+    "name": "PS 87 William Sherman",
+    "type": "school",
+    "latitude": 40.7860,
+    "longitude": -73.9780,
+    "address": "160 W 78th St, New York, NY"
+  },
+  {
+    "id": "school_6",
+    "name": "Brooklyn Technical High School",
+    "type": "school",
+    "latitude": 40.6883,
+    "longitude": -73.9746,
+    "address": "29 Fort Greene Place, Brooklyn, NY"
+  },
+  {
+    "id": "hospital_1",
+    "name": "UCSF Medical Center",
+    "type": "hospital",
+    "latitude": 37.7631,
+    "longitude": -122.4576,
+    "address": "505 Parnassus Ave, San Francisco, CA"
+  },
+  {
+    "id": "hospital_2",
+    "name": "St. Mary's Medical Center",
+    "type": "hospital",
+    "latitude": 37.7815,
+    "longitude": -122.4516,
+    "address": "450 Stanyan Street, San Francisco, CA"
+  },
+  {
+    "id": "hospital_3",
+    "name": "Cedars-Sinai Medical Center",
+    "type": "hospital",
+    "latitude": 34.0752,
+    "longitude": -118.3800,
+    "address": "8700 Beverly Blvd, Los Angeles, CA"
+  },
+  {
+    "id": "hospital_4",
+    "name": "UCLA Medical Center",
+    "type": "hospital",
+    "latitude": 34.0664,
+    "longitude": -118.4445,
+    "address": "757 Westwood Plaza, Los Angeles, CA"
+  },
+  {
+    "id": "hospital_5",
+    "name": "NewYork-Presbyterian Hospital",
+    "type": "hospital",
+    "latitude": 40.7650,
+    "longitude": -73.9554,
+    "address": "525 E 68th St, New York, NY"
+  },
+  {
+    "id": "hospital_6",
+    "name": "NYU Langone Health",
+    "type": "hospital",
+    "latitude": 40.7421,
+    "longitude": -73.9749,
+    "address": "550 1st Ave, New York, NY"
+  },
+  {
+    "id": "metro_1",
+    "name": "Powell Street BART Station",
+    "type": "metro",
+    "latitude": 37.7844,
+    "longitude": -122.4079,
+    "address": "899 Market St, San Francisco, CA"
+  },
+  {
+    "id": "metro_2",
+    "name": "Mission/24th Street BART",
+    "type": "metro",
+    "latitude": 37.7524,
+    "longitude": -122.4183,
+    "address": "2800 Mission St, San Francisco, CA"
+  },
+  {
+    "id": "metro_3",
+    "name": "Castro Muni Station",
+    "type": "metro",
+    "latitude": 37.7621,
+    "longitude": -122.4350,
+    "address": "Castro & Market, San Francisco, CA"
+  },
+  {
+    "id": "metro_4",
+    "name": "Hollywood/Highland Metro",
+    "type": "metro",
+    "latitude": 34.1017,
+    "longitude": -118.3388,
+    "address": "6801 Hollywood Blvd, Los Angeles, CA"
+  },
+  {
+    "id": "metro_5",
+    "name": "Wilshire/Vermont Metro",
+    "type": "metro",
+    "latitude": 34.0635,
+    "longitude": -118.2924,
+    "address": "3456 Wilshire Blvd, Los Angeles, CA"
+  },
+  {
+    "id": "metro_6",
+    "name": "72nd Street Subway Station",
+    "type": "metro",
+    "latitude": 40.7782,
+    "longitude": -73.9818,
+    "address": "2 Broadway, New York, NY"
+  },
+  {
+    "id": "metro_7",
+    "name": "Grand Central–42nd Street",
+    "type": "metro",
+    "latitude": 40.7527,
+    "longitude": -73.9772,
+    "address": "89 E 42nd St, New York, NY"
+  },
+  {
+    "id": "metro_8",
+    "name": "Jay Street–MetroTech",
+    "type": "metro",
+    "latitude": 40.6922,
+    "longitude": -73.9872,
+    "address": "Jay Street, Brooklyn, NY"
+  },
+  {
+    "id": "grocery_1",
+    "name": "Whole Foods Market Castro",
+    "type": "grocery",
+    "latitude": 37.7642,
+    "longitude": -122.4361,
+    "address": "1765 California St, San Francisco, CA"
+  },
+  {
+    "id": "grocery_2",
+    "name": "Rainbow Grocery Cooperative",
+    "type": "grocery",
+    "latitude": 37.7679,
+    "longitude": -122.4108,
+    "address": "1745 Folsom St, San Francisco, CA"
+  },
+  {
+    "id": "grocery_3",
+    "name": "Bi-Rite Market",
+    "type": "grocery",
+    "latitude": 37.7619,
+    "longitude": -122.4237,
+    "address": "3639 18th St, San Francisco, CA"
+  },
+  {
+    "id": "grocery_4",
+    "name": "Whole Foods Market Beverly",
+    "type": "grocery",
+    "latitude": 34.0756,
+    "longitude": -118.3755,
+    "address": "239 N Crescent Dr, Beverly Hills, CA"
+  },
+  {
+    "id": "grocery_5",
+    "name": "Erewhon Market Silver Lake",
+    "type": "grocery",
+    "latitude": 34.0842,
+    "longitude": -118.2681,
+    "address": "3301 W Sunset Blvd, Los Angeles, CA"
+  },
+  {
+    "id": "grocery_6",
+    "name": "Whole Foods Market Tribeca",
+    "type": "grocery",
+    "latitude": 40.7193,
+    "longitude": -74.0110,
+    "address": "270 Greenwich St, New York, NY"
+  },
+  {
+    "id": "grocery_7",
+    "name": "Fairway Market Upper West Side",
+    "type": "grocery",
+    "latitude": 40.7812,
+    "longitude": -73.9835,
+    "address": "2127 Broadway, New York, NY"
+  },
+  {
+    "id": "grocery_8",
+    "name": "Brooklyn Fare",
+    "type": "grocery",
+    "latitude": 40.7023,
+    "longitude": -73.9907,
+    "address": "200 Schermerhorn St, Brooklyn, NY"
+  }
+]
